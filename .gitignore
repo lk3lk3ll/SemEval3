@@ -1,0 +1,4 @@
+.venv
+.idea
+generated_sentences
+__pycache__
