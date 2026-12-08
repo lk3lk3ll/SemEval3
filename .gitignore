@@ -2,3 +2,6 @@
 .idea
 generated_sentences
 __pycache__
+prepared_data
+prepared_data.csv
+

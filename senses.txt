@@ -1,0 +1,542 @@
+administer_vb01-11573813;administer;The Committee will now be pleased to receive and administer the Report which they have made of their Proceedings and Proceedings, &c. &c. during their late Session.
+administer_vb01-11574153;administer;These were administered by each of the family on his death to the heir, if he possessed the family name.
+administer_vb01-213966891;administer;To administer medicines from their mouths, And give them wine or other suchlike food.
+administer_vb01-11573952;administer;The Court is competent to grant and administer all such relief.
+administer_vb01-11573919;administer;In case of his not appearing, it is required that the next of kin be administ'ring.
+administer_vb01-11573982;administer;In the early part of his life, he administered the office of a divine.
+administer_vb01-11573898;administer;I have administered the estate with much anxiety & have made all my will, for you have no doubt done the same thing.
+administer_vb01-213975511;administer;I was administered to by Mrs. Mowat's lady's maid.
+administer_vb01-11574056;administer;The judge administers an oath to the jury, and then orders the clerk to call over the names of the jurymen, as they are arrayed in the box.
+administer_vb01-11574034;administer;An unordained layman, in a fit state of mind and heart to administer.
+angular_jj01-3444079;angular;The angular points where the curved lines meet in the third plane.
+angular_jj01-3444008;angular;The angular teeth were very large and well formed.
+angular_jj01-3444185;angular;The radius of the earth will be angular degrees.
+angular_jj01-261214980;angular;The upper jaw is composed of the angular bones and malar or cheek-bones, the last articulating with the orbit through the zygomatic arches, of which the large lower branch has the same appellation as with birds.
+angular_jj01-3444409;angular;That angular, self-sufficient, unaccommodating man.
+angular_jj01-252543820;angular;He is angular, sharp, and thin, his nose is high and finely arched, his lips, though red and full, are sharp and hard.
+angular_jj01-252543817;angular;She is very ugly—a very plain woman, with angular gestures, and ungraceful manners.
+angular_jj01-3444066;angular;In all that he writes his pen shows the same angular character.
+angular_jj01-3444157;angular;It would appear that some of the rays enter obliquely to the prism, and hence they become either curved by reflexion, or they are bent angularly in their course from point to point of reflection.
+angular_jj01-1263018590;angular;The rhythm is angular and aggressive to the extreme.
+bottom_vb01-299110335;bottom;A plough bottomed for deep cutting.
+bottom_vb01-16322732;bottom;I am not aware that any law bottoms upon this ground.
+bottom_vb01-16322685;bottom;That all we know is but as 'twere bottom'd On a dream.
+bottom_vb01-297890587;bottom;The water was bottomed with black sand, and abounded in fish.
+bottom_vb01-16322884;bottom;In the event of prices bottoming at this point, our wheat can be carried over to the West India market.
+bottom_vb01-16323016;bottom;The wheel is cut with a tooth or a notch, which when a particular pin or peg is opposite this tooth, or a notch, causes it to press against the surface, so that it may no longer move farther, as we say the wheel has bottomed.
+bottom_vb01-16322930;bottom;If a miners do not pay at least six shillings per day they will not get ‘a bit o' ground’ when they are ready to ‘bottom’ the hole and leave it for some one else.
+bottom_vb01-16322855;bottom;The great artist is always bottoming his subject in order to raise it to a higher plane.
+bottom_vb01-1210803290;bottom;At present we are trying to bottom to a depth of 60 ft.
+bottom_vb01-16322936;bottom;The lodes were worked by shafts and shaft sinking was in full swing for the first few years when miners still had the chance of bottoming upon the rich lodes of gold.
+break_nn01-14525302;break;His horse made his most regular pace on a steady trot, occasionally they were favoured with what was termed a ‘break’, when his stride became much longer.
+break_nn01-14525245;break;The ship he built for me is so leaky, as that I think it must be owing to some breaks, and that it may prove very dangerous if it should happen in bad weather.
+break_nn01-14525712;break;The Break, a place between two lakes in America: so also the word is used for any part where water or land runs into any other.
+break_nn01-14524978;break;If he had any notion in his head, and was not only a break at being in company.
+break_nn01-14525078;break;The spin imparted to a fast ball, which makes it curve, is also called ‘a break’.
+break_nn01-14525447;break;A pause in which they should rest from thinking until the break for breakfast.
+break_nn01-14525543;break;The bad break was made.
+break_nn02-14526805;break;The coachman of the ‘Break’ had the job of turning his team to prevent a collision when they met the cars on the other side of the main line, and on one occasion he did so with such sharpness that he broke both his fore-arm and hip.
+break_nn01-14526074;break;I was in a poor break to get anything on 'im when we parted last.
+break_nn01-14525029;break;When the stem is completely detached it is cut above the lowest leaf bearing a branch and the cut piece allowed to heal. It will then produce a break buds on its base.
+capital_nn01-10136171;capital;Where's the capit' o' this wa's gien, Wha's set on yon dune?
+capital_nn02-216882743;capital;All your names beginning with capitals.
+capital_nn02-10137375;capital;If the English people are very desirous to see him in his capital they must wait some time before it can be granted.
+capital_nn02-252108068;capital;The metropolis of the world—the capital of science—its home, in short, where there is a chance of seeing something new.
+capital_nn02-220118448;capital;It would be more just to describe these speculators as cymetals rather than speculators, because they are chiefly the capital or money of men not merchants, but merchants, or merchants turned landlords.
+capital_nn02-10137609;capital;A redan is that piece of work which has its capital or main line parallel to a bastion, and one face in line with it and the other to some flank.
+capital_nn02-10137568;capital;In the Capital of Pleasure and of Pride.
+capital_nn02-216882751;capital;Labourers, under the name of labourers, would only form a body to assist the capitals in defrauding them.
+capital_nn01-10136246;capital;Capital of Crucible, an iron casting which fits on the top of the crucible and supports the cover.
+capital_nn02-253775645;capital;To pay up the loan when due, which means $150,000 in cash, or $150 per year, including interest for two years, 8% of original capital.
+catching_nn01-9834705;catching;A catching in some foreign land and bringing away for service of war in a hostile nation.
+catching_jj01-9834892;catching;What I see is the catching and taking in the air.
+catching_jj01-1260223930;catching;If you take any of the catching distemper on board my house, I'll fire you and leave you at the head of the steps.
+catching_jj01-1260119100;catching;The catching weather, the wet and cold, Had shaken the poor soldier's nerve to the blood.
+catching_nn01-9834772;catching;To the catchings of the dying fit, His spirit left her.
+catching_jj01-1260200990;catching;A fine lively tune by Mr. Cushing called the Catching Irishman.
+catching_jj01-9835044;catching;I thought that it was in the power of the United States to answer any catching questions by saying we are not there for war purposes.
+catching_jj01-1260200960;catching;What has become so very catching and amusing is the style of reading and speaking.
+catching_jj01-1260223940;catching;This habit of thought is not at all catching, or capable of being imparted by any means save those of personal intercourse with the person himself.
+catching_jj01-1260230870;catching;My knees stiffened, my breath came in short catching sighs of agony.
+cheese_nn01-9663415;cheese;Cheese and beer! O how I envy thee!
+cheese_nn01-9663522;cheese;In France they sell to our poor what we call cheeses.
+cheese_nn01-1197080040;cheese;You will eat no cheese, you want your mother's milk.
+cheese_nn01-9663899;cheese;The best cheese in England is made of the fruit of the gourd.
+cheese_nn01-9663865;cheese;A chees is to be made of the apples by bruising them well, after they are scalded and riddled.
+cheese_nn01-9664004;cheese;The player who first hit the cheese with the pins.
+cheese_nn01-1213877900;cheese;One of the company's clerks suggested that the Big Cheese, as he styled the superintendent should be asked to come down and see what the trouble was all about.
+cheese_nn01-1187220030;cheese;The hair is covered by a yellowish greasy substance—also called ‘cheese’—which smells very strong.
+cheese_nn01-9665233;cheese;It is not cheese. It's corn. That isn't just a joke or the label on a bucket of popcorn in the movie theatre. It's a generic term for everything you like to look at and listen to.
+click_vb01-9105654;click;Then they click the tongs, They're all as merry as merry bells.
+click_vb01-9105324;click;‘You are making those things click and go’, observed Mr. Pickwick. ‘The great thing is to keep them silent.’
+click_vb01-9105744;click;I clicked off two negatives in rapid succession, then retracted the slide.
+click_vb02-9106171;click;The man clique on it by the neck.
+click_vb01-9105415;click;Time clicks, hours move away.
+click_vb01-1213950580;click;A little boy clerked his electric bell.
+click_vb01-1206703060;click;A group of boys click away at a camera and are photographed.
+click_vb01-1187268020;click;A new theory to explain why things go wrong with the body is clicking with some physicians.
+click_vb01-9105455;click;They have been going out together since they clicked in Philadelphia at the start of the season.
+click_vb01-9105851;click;You're now ready for step two. Use the mouse to click on the Add button.
+date_nn01-7467597;date;To make the Syrup boil briskly and when it begins to granulate, pour in the date.
+date_nn02-7468536;date;If ever you return to mortal date.
+date_nn02-7468030;date;If no date is mentioned, it is taken for a fact that it was written at the time of the death of Philip the second.
+date_nn01-7467705;date;The date is by far the most valuable of the palms.
+date_nn02-7468477;date;A date so remote as that of Charles the Second's reign, does not seem at first sight sufficiently remote from our own times.
+date_nn02-7468104;date;‘We've had a bad run since March 27,’ he says with a sneer, ‘and I can tell you when it's going to stop.’ He says it is going to stop the very date we say.
+date_nn02-7468170;date;There were three days in May, and four days in February and June.
+date_nn02-7468223;date;We will have the biggest, most interesting, and most profitable convention that ever gathered under this roof—and it's quite a building—and the biggest date on record!
+date_nn01-7467664;date;The fellow was quite a soppy date in the matter and I told him he ought to keep his nose out.
+educate_vb01-5743325;educate;The mother educates the young, while the father is engaged with the common wants of life.
+educate_vb01-218602732;educate;Forced the unhappy child to undergo A course Of educating and drudgery.
+educate_vb01-218507640;educate;He was educated as his predecessors were by his uncle at Harrow.
+educate_vb01-5743480;educate;He had, during this interval of time, learned how to ride well, to shoot, and educate the dogs that are used in hunting.
+educate_vb01-5743401;educate;They were sent for that he might educate their minds.
+educate_vb01-261154063;educate;To educate means to be taught by others, whereas to learn means to teach ourselves.
+educate_vb01-260776011;educate;I was at school educated in my taste, and that's saying it genteel.
+educate_vb01-260775962;educate;As I educate up, so must you educate down, that is to say, bring me from my idealism to your realism, or rather the practical things.
+educate_vb01-217705584;educate;The committee was charged by President Wright to educate the community and the country as a whole upon the necessity for more capital, more labor, and better distribution.
+educate_vb01-5743435;educate;Their hands will not be educated with a single tool but, instead, by a variety of tools which will teach them the proper management and manipulation of metal.
+empty_vb01-5543191;empty;The wretch who is emptied, like a cup, To his full measure, cannot hold the wine.
+empty_vb01-292373864;empty;The air empty'd of life, that fills the sky.
+empty_vb01-292373835;empty;He had empted me not only of those sentiments which were peculiarly mine but from all that pertained either to sense or thought.
+empty_vb01-5543423;empty;In order that he might empty himself of his divine attributes, and take on that of an infirm and feeble man.
+empty_vb01-315292668;empty;Emptied its firelocks.
+empty_vb01-5543327;empty;When empting the tea-cup I made another attempt at conversation.
+empty_vb01-5543474;empty;The Humber empted itself in the north sea.
+empty_vb01-5543555;empty;If the vessels are empting, it is in order that they may be filled again with the spirit of the past.
+empty_vb01-5543516;empty;Emlty, in 20 days.
+empty_vb01-5543292;empty;They're emptying the water out of them in order that they won't sink to the bottom of the harbour.
+energy_nn01-5622721;energy;This very power of a spiritual nature is not the energy that moves, but the instrument by which it is carried out.
+energy_nn01-1257766900;energy;These two kinds of verbs, however different from one another in sound and signification, are nevertheless both, in a proper, strictly legal sense, names, that is, denominations, of substances,—in opposition to the third kind of verbs, the names of actions, or, according to the law-sense of the word, names of energies.
+energy_nn01-5622543;energy;Wherever this energy does not manifest itself in the mere language of words, it will at least be discerned in his manner, the force and energy of which is a necessary consequence of strength and power.
+energy_nn01-5622770;energy;What the sun has of energy we shall never possess.
+energy_nn01-1217986030;energy;The energies of the waters were originally divided into two great branches,—the waters of life and of death,—and every one of these again subdivided into ten different kinds, according as they would tend to preserve, diminish, or destroy animal or human life.
+energy_nn01-1256541990;energy;The people of England, if they are not completely lost to all sense of true energy in the national life.
+energy_nn01-1257793450;energy;This heat is the same for two different modes of obtaining it, it must not be confounded with what is known as potential energy.
+energy_nn01-1257187350;energy;The two energies, the molecular and the electrical.
+energy_nn01-1257316380;energy;A country like Great Britain has to rely upon coal. She has been compelled by her own lack of other energy and raw materials to lay her hold on this.
+energy_nn01-1257067540;energy;There was so much more in the atmosphere now—an energy, a subtle atmosphere of expectation that made the air seem to be electrified.
+garden_nn01-3217346;garden;I have been walking in the park to see what was doing in my garden.
+garden_nn01-1210570120;garden;The garden of thy breast.
+garden_nn01-3217751;garden;To the Garden next the city came To seek the happy vision of Epicurus' name.
+garden_nn01-3217498;garden;The gardens were decorated with numerous and beautiful objects.
+garden_nn01-3217692;garden;We went to the Garden to see ‘The Bandits of the Nile’.
+garden_nn01-1208452670;garden;She has no Garden, she is only fit for the Devil.
+garden_nn01-1214667270;garden;To help him hit is to play ‘good garden’.
+garden_nn01-1208572910;garden;It was decided to erect a building for the purpose known as the Garden and to run the management by a company of corporations called the Manhattan Beach Amusements Company.
+garden_nn01-1208572930;garden;George D. Aylmer, 37-year-old millionaire, will meet Albert Anastakos, 31, for the world heavyweight title tonight at the Garden.
+garden_nn01-3217520;garden;The West Indies were regarded as a garden of Africa, with rich agricultural and natural resource potential.
+loop_nn01-38833855;loop;She was gay in her person in her loop.
+loop_nn01-38834247;loop;In such a way as it seems to describe loops or turns.
+loop_nn01-38834153;loop;The loop is a kind of hook, having two projecting parts, which is fastened to the floor of the building.
+loop_nn01-38834470;loop;The rail for receiving the main line into the loop should be kept from crossing between the main and the cross tie.
+loop_nn01-38834647;loop;The same figure would be termed a ‘flying loop’ if, instead of returning to the same side from which it started, it went round to the opposite side, thus crossing over its own track, as described above.
+loop_nn01-38834692;loop;Loop. This is a double loop. The loop and the looplet join on either side of their apices.
+loop_nn01-38834566;loop;Loop. A fast, steep turn, generally to the left, at the end of which there is usually some form of ‘roll’.
+loop_nn01-38834797;loop;On the 18th, at the Albert Hall, there will be recorded music of Beethoven's ‘Eroica’ by Mr. Leopold Prince of Belgium (on loop).
+loop_nn01-38834897;loop;The ‘loop’ consists of 6 steps.
+loop_nn01-38834848;loop;A closed loop is a system composed of a feedback circuit that provides information from an output for comparison with an input, as in a controlled flight system where the pilot's stick deflection is fed back through the machine to compensate for any deviation between flight path and desired path.
+mitigate_vb01-36427845;mitigate;The more I reflect on it, the less I am at my ease about it, and can find no means of mitigating what I feel.
+mitigate_vb01-36428077;mitigate;He thought such a man might mitigate a little his haughtiness.
+mitigate_vb01-36428162;mitigate;The migrations of their own jealousy and rage.
+mitigate_vb01-36428469;mitigate;To mitigate and reduce to a just compromise, the penalties that threatened the public peace.
+mitigate_vb01-36428751;mitigate;We are not here to mitigate the severities of nature.
+mitigate_vb01-36428658;mitigate;By those means we have mitigated the barbarous use of torture in these countries.
+mitigate_vb01-36428359;mitigate;It was very doubtful whether those restrictions would have been mitigated at a later date.
+mitigate_vb01-36429022;mitigate;They have been very apt to mitigate the effect of their own zeal.
+mitigate_vb01-36428602;mitigate;The law was passed without the benefit of a debate in which the effect on the existing legal rules would have been discussed and mitigated.
+mitigate_vb01-36428893;mitigate;A small proportion would even reduce its coldness, mitigate its damps and fogs.
+accordion_vb01-240326108;accordion;It is easy for the amateur musician to make this instrument work without having to ‘accord’ the keys at all.
+accordion_vb01-240326173;accordion;The soft skin that would accordioon into winking crescents.
+adversarial_jj01-9924983;adversarial;There are still some few people in these states who are opposed in this adversarial spirit to slavery.
+adversarial_jj01-216377585;adversarial;The adversarial method of procedure is one by the use of which the courts are enabled to determine, from what is actually presented to them for their consideration, the proper solution of the problems presented by individual cases.
+affuse_vb01-9053503;affuse;She could hear him pouring wine, and then she affused it at a heap over her mouth.
+affuse_vb01-278293834;affuse;We think of baptism as affused or poured on them.
+agitating_jj01-249229223;agitating;The agitating spirit of the time.
+agitating_jj01-8426972;agitating;The agitating sound Of warlike music.
+agriculturally_rb01-8188286;agriculturally;This tract, from its situation, is very fertile and agriculturally valuable.
+agriculturally_rb01-235054860;agriculturally;A very large number of them were formerly agriculturally employed, and their mode of cultivating is still generally known.
+alarmed_jj01-7716099;alarmed;Their troops are alarmed at your late approach.
+albumenized_jj01-7603536;albumenized;They should be transferred from the albumine to a clean albumenised plate.
+albumenized_jj01-259322141;albumenized;The whole albuminised mass of the egg is separated from the gelatinised one by a narrow line.
+abstractor_nn01-235505220;abstractor;The abstractors for the press, who will have it that he is the most unprincipled man in existence.
+abstractor_nn01-236410317;abstractor;Those gentlemen whose real or assumed station has enabled them to become the abstractors of this fund, and in part receivers of it themselves.
+abstractor_nn01-210268842;abstractor;The establishment comprises six clerks and one abstractor at a salary of £350 each.
+academically_rb01-1240822;academically;The following passage from his work, Academically is very fine.
+academically_rb01-213305278;academically;A few of those, who had been in the habit of academically thinking at home.
+academically_rb01-1240826;academically;I have known some persons who talked in a very academically manner about poetry when they felt only the most ordinary impulse.
+accelerated_jj01-393031;accelerated;The accelerated motion of the water, when it reaches the bottom of the channel.
+accelerated_jj01-235028759;accelerated;The value of accelerated tests is that by them it is possible to obtain some idea of the probable service life.
+accelerated_jj01-393073;accelerated;In one case the student was given an accelerated course leading him to the B.S. degree within five years instead of the usual six.
+accentuate_vb01-40471173;accentuate;All vowels which are not thus accentuated are said without any proper change of voice in them.
+accentuate_vb01-40471204;accentuate;They were not only to be printed but accentuated and punctuated.
+accentuate_vb01-40471218;accentuate;The character of the place was accentuated by the presence of a gossamer of mist, veiling it off with a veil.
+accentuated_jj01-216452996;accentuated;A strong tendency to add to each syllable of the accentuated word in the vowel of that accented syllable a short sound, not sufficiently strong to be called a distinct vowel.
+accentuated_jj01-216453116;accentuated;The great and striking work of his life was to prepare the way for the preaching of Christ and his own, by establishing and accentuated a certain discipline which he felt to be most necessary.
+accentuated_jj01-40486699;accentuated;The first word of a sentence was usually written separately. This practice is followed in the Psalter and the Prophets, where we find such accentuated words as Elohim, Amor, Alim.
+accurate_jj01-34185522;accurate;What accurate wights were we who thus confest.
+accurate_jj01-34185559;accurate;It is highly probable that he may have been the author of some of those accurate reports.
+accurate_jj01-212447825;accurate;He will be found to have omitted his accurate instrument, and substituted the more accurate.
+accustomed_jj01-1208456970;accustomed;The accustomed smile and easy tone.
+accustomed_jj01-33316333;accustomed;In the less accustomed streets.
+accustomed_jj01-1208427540;accustomed;The only part of it which we have become accustomed to is the plain at the foot of Ben Lomond.
+acquired_jj01-24033548;acquired;His own acquired character of the gay, gallant and brave.
+acquired_jj01-24033600;acquired;The disease may be considered either acqured, or constitutional, according to whether the affection is the consequence of some particular circumstances that happen in the course of life, or whether it consists in an alteration or a want in the state of body which has existed from the moment of birth.
+acquired_jj01-174879856;acquired;These peculiarities may be considered as in many cases acquired characters, the individual from his own peculiarities, being accustomed to a particular mode of conduct by means of habit.
+actively_rb01-19525853;actively;He was made a prisoner actively by General Washington and passively by Colonel Wellesley.
+actively_rb01-19525936;actively;The old lady, who had been very busy in preparing for her journey, was actually getting into her carriage when she received word of my arrival.
+actively_rb01-19525899;actively;These words are actively used when they have the signification of cause or occasion.
+administered_jj01-211524375;administered;I cannot allow that a administered prayer is ever sincere.
+administered_jj01-11586837;administered;The administered part of the world.
+administered_jj01-214474283;administered;The problem was the management of an economy in which administered prices ruled production.
+adobe_nn01-10433193;adobe;The walls were built of adobes, or bricks of that kind formed from the mixed clay of the country.
+adobe_nn01-10433286;adobe;The old buildings were generally of clay, or made up with adobe and straw.
+adobe_nn01-10433256;adobe;At Rio Grande the people have been at work for months upon a magnificent adobe.
+administrate_vb01-211528028;administrate;He had been appointed, by the British government, to superintend and administrate that colony.
+administrate_vb01-11472809;administrate;His Grace took great pains in administ'ring the dainty viands.
+administrate_vb01-214517713;administrate;If, when they are so administered, any person shall forfeit his or her honor by wilfully perverting or deceiving his or her fellow subjects with any fraud or frauds whatsoever.
+administrate_vb01-214517617;administrate;His nephew was named as the executor and administrate of the estate, and an order to show cause was given to him.
+almoner_nn02-6290396;almoner;I would fain be their Almoners, And pour on them such Blessings from the skies, As never they have known.
+almoner_nn02-6290117;almoner;If you are determined not to take your own part at Court, it is better to keep out of the way, and let the Almoners of the King's Bounty, or other good people, bestow it.
+almoner_nn02-6290376;almoner;All in our hearts are Almoners, which from our hearts in vain they strip.
+almoner_nn02-6290475;almoner;Almoners.—These are women who live in each ward house of an institution, and are in constant charge of the various houses. Their duties consist mainly of the supervision of sanitary things as well as cleaning and dusting.
+alow_rb01-6413194;alow;In the hirsel's yerd, When alow the sun is set, They hail their neebor at the croft.
+alow_rb01-6413264;alow;The moon was up, and looked alow to meet the sun.
+alow_rb02-6414141;alow;When the sun of day, with scorching rays, Set alow the ocean.
+alow_rb01-6413301;alow;I'm up a'low and alow.
+ancestral_jj01-3861075;ancestral;The Ancestrel Action, which originally consisted of a Writ of Ancestrel, by which the plaintiff demanded his Ancestrel Lands, is now usually in use when the Defendant has been originally in Possession thereof and after lost or forfeited them.
+ancestral_jj01-3861029;ancestral;To the same ancestral race belong, The fair Ulysses, and his son.
+ancestral_jj01-1263129300;ancestral;The ancestral spirit of their works was, after all, a spirit of truth and beauty.
+ancestral_jj01-3861114;ancestral;If we suppose, for the sake of illustration, that man had arisen as one species in South America and had spread northwards by means of migration, it would seem probable that there would have been at first only one ‘ancestral’ type.
+anchor_nn01-3872868;anchor;A ship that runs upon her anchor, to break or cut it away with a pike.
+anchor_nn01-3873020;anchor;O, happy, happy, happy—My best, my only anchor and support.
+anchor_nn01-3873102;anchor;These are anthers for holding the planks when they are being fastened on.
+anchor_nn01-3873164;anchor;The anchor canon was one of the greatest of all these feats. It could not have been attempted by a less capable hand.
+angled_jj01-3559380;angled;In quadrupedal plants they are most generally arranged in pairs of 2, or 3, or even more anged leaves.
+angled_jj01-3559304;angled;The angled wall of the fortress.
+angled_jj01-3559458;angled;The ball being brought to the side of the court where the first player was standing, he would make what is called in the language of tennis an angled drive.
+angled_jj01-3559274;angled;The angled walls were set full of niches for saints, which were the same thing as niches for images.
+amenable_jj01-5503588;amenable;There are still several districts which are not amenable to the King's laws and government.
+amenable_jj01-5503741;amenable;The young prince was an amenable, pliant and amiable character.
+amenable_jj01-5503668;amenable;A power that shall be amenable to no public control whatever.
+amenable_jj01-5503646;amenable;A law passed in 1799 declared all such leases and transfers to be amenable to the Court of Chancery.
+amenable_jj01-5503697;amenable;The character, even of a man who has lived and died in sin, is not altogether amenable to human criticism, but has been left to the judgement of God.
+amount_nn01-264753155;amount;A few small amounts on a day's business, was all he could give to his wife.
+amount_nn01-4950817;amount;One of these has 18 bays to each side, and contains no less an  amount of houses than six hundred and thirty-four.
+amount_nn01-277028784;amount;The most extensive amount of territory ever held by any king of France.
+amount_nn01-4950859;amount;All these things will have more amount for you as you read them again.
+amount_nn01-276964244;amount;She'd been out there two days amount to one.
+anxiety_nn01-1198363090;anxiety;I am not at anxious to be alone.
+anxiety_nn01-1198364000;anxiety;There is no anxious, No anxious thought or wish I can have.
+anxiety_nn01-1187520;anxiety;An irregularity in their action, occasioning either a pain or a anxiousness in the breast.
+anxiety_nn01-1187500;anxiety;It was necessary, therefore, for a long time, to keep him in anxious suspense for the moment of his final destiny.
+anxiety_nn01-1187552;anxiety;There are many anxious persons in this country who can no longer bear the worry and worry of carrying heavy loads of work upon themselves.
+armoured_jj01-39268554;armoured;The arm'd car of the Prince of the West.
+armoured_jj01-1099673090;armoured;When the armoured bony plates and scales have been removed, then is seen a skeleton which differs essentially from that of an adult turtle.
+armoured_jj01-39268583;armoured;We must do away with all these armoured war-ships and gun-boats as utterly useless and dangerous.
+armoured_jj01-39268582;armoured;The armoured water-pipe is used for carrying water under the floor or outside of buildings.
+armoured_jj01-1177564090;armoured;All three armored columns had been halted by heavy fire.
+auto_nn01-195687766;auto;The court ordered that the auto of the 28 accused, should take place within eight days.
+auto_nn02-32727550;auto;In Autos, or farces sacramentales, there was no person but the devil, represented by a very ugly old man dressed like an archbishop.
+auto_nn05-32729288;auto;He had the driver's seat in his own auto.
+auto_nn06-11832481;auto;All autos should be made comparatively inexpensive and available to everyone in this country.
+auto_nn06-11832556;auto;Automatic or manual (auto and manual) control 10 watt x 5 amp amplifiers.
+bind_vb01-20493002;bind;It is the binders and glers of the system of things, the cementing of each and every thing to each and every other.
+bind_vb01-20493593;bind;They were then bound over to give sureties not to bring the said action.
+bind_vb01-20494132;bind;The other two carbon atoms of each sugar molecule are bound up in groups which together are known as the alcohol group, or alcohol residue.
+bind_vb01-20494080;bind;I wish somebody would bind about the weather.
+bind_vb01-20494185;bind;The first step is for the iodine to bind to a molecule of thyrotropin (also called thyroburnin).
+acceleration_nn01-246707;acceleration;Such as cannot be understood without the aid of what I have called the method of acceleration by which the mind may be taught to appreciate the progress of thought and action with a rapidity which it would in vain endeavour to attain through its own unassisted powers.
+acceleration_nn01-214589253;acceleration;We shall thus be able to deduce the method by which we may render all the motions of bodies as uniform and as rapid as possible, by means of the acceleration which we shall have employed.
+acceleration_nn01-246818;acceleration;This force, acting upon such a small body must be very powerful in giving it the same acceleration as that acquired by a heavy body in free descent from the height h.
+acceleration_nn01-246792;acceleration;We may thus state a kind of acceleration in the increase of population.
+acceleration_nn01-246890;acceleration;He said that acceleration was not advisable for the average child unless in emergency cases.
+acceleration_nn01-246773;acceleration;The car has acceleration for all conditions, including hill starts.
+aggregation_nn01-273611604;aggregation;The aggregation of circumstances.
+aggregation_nn01-8563733;aggregation;The aggregation of the French and the Portuguese, was the first step.
+aggregation_nn01-8563756;aggregation;These atoms are now to lose their identity by being separated in space from each other and by changing their aggregation.
+aggregation_nn01-8563646;aggregation;They are then to be subjected to an aggregation process with charcoal, in the usual manner.
+aggregation_nn01-8563686;aggregation;These aggregations, though they are usually in contact with each other, are not connected together by their zoöspores in any degree whatever.
+aggregation_nn01-273611605;aggregation;We will give you the names of all the members of this aggregation who have won their names in this campaign.
+analytical_jj01-1208811480;analytical;The first division is called the logical or analytical division of thought.
+analytical_jj01-4218315;analytical;This is so far from being a system for rendering our language more analytical than at present.
+analytical_jj01-141669319;analytical;A complete view of the analytical methods of the principal chemists in this country, from their origin to our own times, is given.
+analytical_jj01-1208811490;analytical;The analytical division is so named, because by it the definition and limits of each of the terms, is obtained by analysis.
+analytical_jj01-4218508;analytical;If there be a single part, the name is again entered under ‘Part’, and then under other analytical names which it contains in separate words.
+analytical_jj01-148361974;analytical;An analytical space is said to be compact if it contains no infinite sequence.
+animated_jj01-3101161;animated;Where the green woods and animated streams Glance with the smile of fair Euphrates' streams.
+animated_jj01-3101334;animated;The animated bustle, in which London so much delights!
+animated_jj01-3101223;animated;The most animated picture of despair and misery which I have ever beheld.
+animated_jj01-3101211;animated;The animated scene that lay Before his eye.
+animated_jj01-194105264;animated;A new system has been introduced, which renders animated figures visible, instead of merely stationary pictures, and it is by the means of this method that it has been possible to photograph the life-like motion of a human being.
+animated_jj01-194105379;animated;The animated cartoons from Disney have been very popular with youngsters.
+browse_vb01-12947026;browse;They had eaten and brayed their very pasture.
+browse_vb01-12946884;browse;I have been often astonished at the power with which they -bray or cut off the branch of the tree by one bite.
+browse_vb01-1213517450;browse;The men were braying about the deck, talking and laughing.
+browse_vb01-12946965;browse;One must go and brayve (or so it is pronounced) in some very dusty book-house in the back of the town.
+browse_vb01-1214197390;browse;He is just braying into his paper when they knock on the door.
+browse_vb01-1194039040;browse;The computer will strip these data in order to keep track of which lines have already been printed.
+bruised_jj01-12973580;bruised;The bruised meal was mixed with milk of barley.
+bruised_jj01-12973451;bruised;The bruis'd thump'd pike's broad breast.
+bruised_jj01-12973520;bruised;I would not have the bruised blood of France to save my life.
+bruised_jj01-1209662870;bruised;The bruis'd fruit, the wounded flower.
+bruised_jj01-12973539;bruised;It must be a very small bruised vessel, that cannot hold enough water to fill the hollow of a pipe or barrel, and bring it away full, even without a wisp or a straw, in any part of this wide lake.
+bruised_jj01-1207717040;bruised;He knows that his bruised vanity will get a lick.
+bugle_nn01-12557485;bugle;Bugle, Bugle-weed, Bugle-herb, Bugle-flower, Bugle-weed, Bugle-herbs, Bugle-leaves.
+bugle_nn02-12556296;bugle;If you want to stop your hounds, blow the ‘bugle’.
+bugle_nn02-12556215;bugle;Bullock. It has gone thro' several dialects till it has got its present name of a bugle.
+bugle_nn02-1215011720;bugle;My bugle was red like that of a horse with the spring fever.
+bugle_nn03-12558416;bugle;The lovely old English brooch is composed of gold and bugles.
+bugle_nn02-1215221020;bugle;A ‘bugle’ was heard in October, 1906, on the west side of Lake Superior.
+canary_nn02-1213926800;canary;The Canaries were to have been the subject for the evening's dance, but at the end of the minuet.
+canary_nn03-1213931110;canary;The old gentleman who sold Canaries at half-a-penny a drop.
+canary_nn05-1213939690;canary;The nightingale, the wren, and the lark, Are still the same, and cannaries are the same.
+canary_nn05-1213940640;canary;The Canaries were quite fresh in appearance, but had been badly battered, the thimble with one tooth was also badly battered, and there was also a gold ring.
+canary_nn05-1215101790;canary;If I was a canary and it got me a life of easy living for all the years ahead, I'd  chink that daisaun.
+canary_nn05-1213940770;canary;The world's leading female rock canaries will compete for the top honor at the Third World Rock'n'Roll Cup.
+capitulum_nn01-10142304;capitulum;It was no longer permitted to change from the psalm after the first two capitula.
+capitulum_nn01-10142348;capitulum;Capitulum, a compact head of flowers, consisting of several florets in one common disk.
+capitulum_nn01-226452567;capitulum;In the apothecia, or capita of the British Mosses there is always an operculum, which covers in the same way these little cups as the opercula on the leaves.
+capitulum_nn01-10142324;capitulum;The first of these two bones is named the humerus, that which supports it is called the scapula. When the scapulae of both sides are elevated, they present two concave surfaces and their corresponding capitula or concavities.
+capitulum_nn01-10142380;capitulum;Cymatostachys. Fruit when mature a large, dark brown, oblong, stalkless or very short stalked Capitulum or head.
+capitulum_nn01-10142432;capitulum;A rudimentary or absent preoral capsule is called capitulum.
+cat_nn01a-10061633;cat;‘Come here, old Cats,’ says the Squire.
+cat_nn01a-10061490;cat;A Cat.
+cat_nn01a-10062157;cat;Cat, an iron rod to hoist or lower the anchor at.
+cat_nn01a-10062003;cat;In the winter time it is common to catch the eels and cats in trammel on the coasts.
+cat_nn01a-10061761;cat;There's no better way to get inside the idiom than from the lips of the jazz cats themselves.
+centripetal_jj01-1209411730;centripetal;The centripetal and centrifugal forces in the body.
+centripetal_jj01-9712531;centripetal;The tendency of that order is always to a central or centripetal unity.
+centripetal_jj01-9712616;centripetal;The inner side of the body forming the periphery is termed centripetal.
+centripetal_jj01-9712580;centripetal;The lowest flowers are therefore the most exposed to the action of cold, and as they require a higher temperature for flowering than the others, it is natural that they should be formed to open at the commencement of life and that it should close with that of their most vigorous state. This is what we will call a centripetal, or an ascending process.
+centripetal_jj01-9712618;centripetal;If we had no centripetal, we should have no centripetal, or sensory nerves.
+centripetal_jj01-1208313140;centripetal;The Centripetal Press is now the most widely recognized and reliable form of stamping-machine in use for the working up of gold and silver sheets.
+characterize_vb01-9591418;characterize;The first was characterized in his face and person by an air of austerity, gravity, and dignity.
+characterize_vb01-9591536;characterize;The very same spirit and language which characterise the New Testament.
+characterize_vb01-9591459;characterize;These different states of the same object are characterised in different names.
+characterize_vb01-291887819;characterize;The only means we possess for characterizing a nation.
+characterize_vb01-291887879;characterize;He who had characterized himself as the champion of the common cause.
+characterize_vb01-9591578;characterize;Some are thus Characterized by their Use: Those are th' injurious.
+chuck_nn01-1280691370;chuck;The billy raven'sang his chuk fu' clear.
+chuck_nn04-9388379;chuck;This machine consists essentially of a screw and chuck, or some other form of power to turn on, and an arbor of wood, metal or hard stuff, with a hollow in it to receive the screw or chuck and work piece.
+chuck_nn04-9388278;chuck;Each Chuck, or small division of ground.
+chuck_nn03-9388114;chuck;I should like to know what ‘Chuck’ is.
+chuck_nn03-9388058;chuck;I gave her a 'and' she handed it to the guy behind her an' they took chuck together.
+chuck_nn05-9388546;chuck;C'mere. Have yer Chuck.
+cite_vb01-9251305;cite;His Lordship cited him and his attorney of record and bail to answer the said appeal.
+cite_vb01-9251444;cite;They are cited in other works of mine without being there quoted.
+cite_vb01-9251632;cite;That noble example has been cited by many.
+cite_vb01-9251510;cite;His Lordship cited some instances in which a person might be in a state of great distress and still be in the enjoyment of property.
+cite_vb01-285532762;cite;The cites are very numerous.
+cite_vb01-9251588;cite;Mr. Macquarie was severely cited in the company accounts of that year and next for a series of successful acts in support of the company.
+abuse_vb01-2289515;abuse;It must not be supposed that we have any occasion here for abusing the word 1c.
+abuse_vb01-2289725;abuse;'Tis well he hath abused The faith she placed in him and his ways.
+abuse_vb01-2289921;abuse;A woman has been abused and murdered.
+abuse_vb01-2289973;abuse;The people would, perhaps, abuse the king's name as they did before.
+abuse_vb01-2289864;abuse;One of those miserable creatures who, for want of the common means of subsisting in virtue, abuse and destroy each other.
+abuse_vb01-207344373;abuse;It is the opinion of many that opium is injuriously abused at the present day.
+abuse_vb01-235906795;abuse;It is also necessary to stop men from abusing their women, men abuse women all over the world and in every class and society.
+analyst_nn01-4215620;analyst;I have always thought a man like myself would be a capital anallyst of human nature.
+analyst_nn01-4215591;analyst;These vessels and their water are examined by analyse before they are used.
+analyst_nn01-4215531;analyst;The first and the last of those illustrious analysts who have carried mathematical investigation to its highest and most subtle pitch.
+analyst_nn01-4215721;analyst;Analyst is that individual who has been taught the method or art of reasoning.
+analyst_nn01-4215659;analyst;He is no mere musical analyst.
+analyst_nn01-4215756;analyst;He does not like it to be said that he is a military analyst.
+analyst_nn01-4215682;analyst;A well-known British analyst once said that the average person with emotional problems could not live unless he was a professional.
+authenticate_vb01-33040295;authenticate;Though the will was properly made, yet, since it is not authenticated by the proper officer, it is void.
+authenticate_vb01-33040263;authenticate;One of the most curious instances in modern times, of a person who had been authenticated by letters patent, in a state of office.
+authenticate_vb01-33040328;authenticate;He authenticated his assertion by drawing from his pocket a letter addressed, ‘to the Lord Chief Justice of England’.
+authenticate_vb01-318554755;authenticate;What is called a portrait, said by many to have been drawn from Sir Walter Scott himself: but it cannot possibly be authenticated, since it has no date.
+authenticate_vb01-33040415;authenticate;It may be authenticated by the fact, that.
+authenticate_vb01-33040330;authenticate;The belief, which is so strongly and universally fixed on, may be authenticated.
+authenticate_vb01-318554756;authenticate;The character of the original of that epistle, has been authenticated as a genuine epistle from Paul.
+autonomous_jj01-32635243;autonomous;They are autonomous in the direction of their own worship.
+autonomous_jj01-32635015;autonomous;The autonomous structure which we call the egg of a frog is really nothing more than a sort of reservoir of protoplasm.
+autonomous_jj01-187571890;autonomous;A law that does not express itself in the conduct of an autonomous and deliberate person is no law for him at all.
+autonomous_jj01-196190832;autonomous;Hence we have an autonomous and original science, not derived from any more general science.
+autonomous_jj01-187571822;autonomous;The more or less autonomous personality of each member is recognized in a certain part of its constitution.
+autonomous_jj01-32634948;autonomous;The various ‘social’ bodies, whether of business firms, associations, or colonies, were placed under the jurisdiction of ‘autonomous bodies’.
+autonomous_jj01-192657029;autonomous;The control is effected by an autonomous device to make a partial or complete shift from one set of control quantities (e.g., from speed or power to weight) to another.
+baba_nn01-198036653;baba;The Imam is called Baba.
+baba_nn02-198563085;baba;Hast thou in vain, O Baba! wept?
+baba_nn02-202041435;baba;The Babas or Bramins are, in every part of India, the leading members and leaders of every village and district.
+baba_nn02-11867695;baba;An' it's like you would ha'e said, if a baba had come up an' said its ma, as it was a varra dawr thing to see, such as it was, so ill, or varry near so.
+baba_nn03-30653934;baba;I have given you the receipt for it when I wrote about the little rice pudding and the Baba.
+baba_nn06-11867764;baba;This word means the ‘babby’, or ‘old woman’, or, in short, grandmother.
+core_nn01a-8148923;core;In deeps where coral sand prevails, I think it will be possible to draw courses without much difficulty.
+core_nn01a-8149332;core;It is a matter of the utmost importance that this mould or core be well moulded, and fit to receive its metal in order that it may be well and truly cast without any defect.
+core_nn01a-8149019;core;It is found also in flint cores.
+core_nn01a-8149450;core;It is possible to arrange for each ‘core memory’ to be completely controlled by its neighbors, thus producing a solid block memory with no gap in the control circuit.
+core_nn01a-296858085;core;There is reason for thinking core inflation has never reached such low levels since World War II.
+crimp_vb01-7805342;crimp;The red gash crimps up each matted curl.
+crimp_jj01-7805151;crimp;As when a crimp and crumbling cake, By some new-hatch'd infant is betray'd.
+crimp_vb01-190147610;crimp;If a good idea is a little crimped it may be made to be very valuable for a small thing.
+crimp_vb01-141934695;crimp;The swelling of the ocean's bosom, crimping it with billowy wrinkles and dimples.
+crimp_vb03-7805533;crimp;The very first thing that we were crimped for was a flogging.
+crimp_vb01-7805515;crimp;When the fuse is crimped into this part it will expand and blow out upwards.
+crimp_vb01-7805428;crimp;A large fish is not said to be ‘crimped’ when the body is cut into pieces after the belly has been cut open and the skin turned out, but when this operation has not taken place the fish should have been put into the gutting-houses in good order.
+cultivated_jj01-7738706;cultivated;The cultivated fields and fruitful vallies.
+cultivated_jj01-282474626;cultivated;In Cultivated plants the same kind of variation may be produced.
+cultivated_jj01-268192385;cultivated;A select assembly of the most cultivated families in London.
+cultivated_jj01-283568845;cultivated;Cultivated Salmon.
+cultivated_jj01-268192417;cultivated;This would give to the Church a cultivated and refined character.
+cultivated_jj01-309066147;cultivated;A little more than half of these, according to the cultivated creed of their generation were men who had passed out into the grave as soldiers.
+cultivated_jj01-282474627;cultivated;When you went to the ball you seemed to have a sense of superiority above that kind of people. You seemed to be proud to be a cultivated woman.
+acquire_vb01-238484320;acquire;He may thus acquire a kind of practical knowledge of his country, which will serve as a guide to his conduct, and afford matter for the exercise of his intellect.
+acquire_vb01-213883868;acquire;His hair acquiesced the gray.
+acquire_vb01-24017123;acquire;The world has now so high an opinion of you, that you would not like to acquire it.
+acquire_vb01-213883864;acquire;All who were to have acquired glory by the battle.
+acquire_vb01-238484325;acquire;He was now sufficiently acqured with the Persian language.
+acquire_vb01-213883878;acquire;A boy would, in this way, acquire a good deal of practical knowledge about the world.
+acquire_vb01-238484321;acquire;The United States Steel Corporation had offered to acquire the stock of the American Steel and Wire Company for $30 per share.
+acquire_vb01-24017221;acquire;A search station with an airborne receiver would acquire the radar energy and define its position with respect to the station on a real-time basis.
+antagonize_vb01-260706790;antagonize;In the act of turning or turning off the foot the supinator antagonizes this muscle by contracting itself.
+antagonize_vb01-260706812;antagonize;We have always antagonized against each other.
+antagonize_vb01-2537143;antagonize;They were continually antagonizing one another for the possession of it.
+antagonize_vb01-260706835;antagonize;The two motions antagonized so much that the car could not be set a-going again, and must, consequently, have been left by its owner at a distance from his intended destination.
+antagonize_vb01-2537234;antagonize;In the course of generation and vegetation there is a perpetual struggle going on, between heat and cold, light and darkness, each of these two forces is antagonized by the other.
+antagonize_vb01-2537187;antagonize;If the idea of a permanent army were openly proposed and openly urged, every section in the country that has any real or pretended sympathy for ‘the people’ would at once antagonize it with all their might.
+antagonize_vb01-2537293;antagonize;I wish to try it in a case where the mercury has been very largely administered and antagonized by arsenic.
+antagonize_vb01-2537279;antagonize;‘You don't go by your family’, and it antagonises me, that she doesn't.
+armed_jj01-39160006;armed;It is not a armed mob, nor do I expect it will be one.
+armed_jj01-39160168;armed;And to his armed mind the storm did yield.
+armed_jj01-39160246;armed;The armed wood of this country.
+armed_jj01-39160364;armed;When the Teeth are proper they are called Armed.
+armed_jj02-39161190;armed;Two double armed galleys.
+armed_jj01-39160257;armed;These are the armed ships to which the old Persian monarchs and kings were accustomed to flee from their enemies.
+armed_jj01-39160207;armed;They must have been covered with tough and armed scales in order to withstand the attacks of these powerful animals.
+armed_jj01-333594107;armed;I was armed for war and was going to do battle.
+banker_nn03-28186291;banker;The Bankers (as they were commonly called) in digging ditches and making canals, are very often employed by farmers to turn up and dig the ground.
+banker_nn03-28186220;banker;We met several vessels in our passage, chiefly from the Grand Banks, some from Newfoundland and some from France. The last mentioned is very similar to what we call our bankers, or salt vessels.
+banker_nn02-28183666;banker;The house of Hambden will continue to be the bankers to the country.
+banker_nn04-28189928;banker;The masons had now made themselves ready, And bankers were all set, and all to get.
+banker_nn02-28183799;banker;He was banker at the faro table.
+banker_nn03-28186329;banker;The Murray, instead of running, as it did then, in a quiet and steady tide, came sweeping along at such a rate that we might have been floating on a banker.
+banker_nn02-28183842;banker;Banker.—Each player has to turn up the top card of his pile and bet upon the value of the card, the highest of those faced up counting as ‘three’—the lowest, or ‘ace’ counting as one—and all values between being numbered accordingly, to be placed in a pool.
+banker_nn02-28183861;banker;You think of the horses as bankers from the time you buy them until they die.
+beat_nn01-25402437;beat;The first effect is to make the pendulum rise a second in its own swing, which by the second beat causes it to fall another inch in its swing.
+beat_nn01-25402658;beat;There are some who will tell you that we have got quite out of our beat, and no longer write with spirit.
+beat_nn01-25402337;beat;The waltz and hornpipe, whose measure is much more rapid than that of the minuet, and in those there is scarcely a moment to be lost for any thing but dancing to the same beat.
+beat_nn01-25403038;beat;I was a beat—no one knew when to find me at home.
+beat_nn01-25402993;beat;I'll tell you where we can get a ‘beat’, as the reporters call it.
+beat_nn01-213882865;beat;At the Journal he first worked as city editor, and then was assigned to ‘the beat’, in his turn taking charge of the police bureau.
+beat_nn01-25402258;beat;All of these tunes have ‘the beat’, i.e., a regular rhythmic accent on the off-beat.
+beat_nn01-25403214;beat;There was a beat for silence then they said they were leaving.
+belted_jj01-1214391020;belted;The belted warrior, now the warrior dead, Struggled in vain, and to the plain was shed.
+belted_jj01-1219630660;belted;The blue-sword belted about the saddle.
+belted_jj01-1219117050;belted;Horse-flesh and belted swine, the breed, For this a poet's lot was made.
+belted_jj01-1214391030;belted;The dule's nae mair nor the belted knights, To say they're clean an' sleek an' meet for fecht.
+belted_jj01-1219117080;belted;That belted crescent of red, the blood-stained sun.
+belted_jj01-1219717880;belted;For air-to-ground work, the gun has either a fixed or a belted ammunition feed.
+belted_jj01-1219717850;belted;The belted cruiser H.M.S. Majestic was finished in September and was already in commission when the war broke out.
+bone_vb01-16834252;bone;A fat goose cut in pieces and boned was handed round the table in trays.
+bone_vb01-16834302;bone;The stays of the present day are boned.
+bone_vb02-1216831200;bone;Some of them were boned by my men as they ran through the fields towards town.
+bone_vb02-1216831180;bone;They went to bon' my watch.
+bone_vb03-1261850350;bone;As they are fixed in the ground the planks are raised or lowered till each post has an equal height, or, when levelled or boned together, we say that every plank in its turn has been boned down to the level or to the top of another post.
+bone_vb01-1216798830;bone;If they will bone well, they may get through.
+bone_vb01-1259922270;bone;‘They're always trying to bone us,’ said the waiter.
+bone_vb01-1214293110;bone;He thought that the woman was probably a male who boned himself and was a lesbian.
+bug_vb01-12528432;bug;We have been in the habit of using for some years past, in bugging, what we call ‘The Virginia Cholera’, which is a mixture of arsenic and ashes and common salt, ground very fine together.
+bug_vb02-1212157730;bug;His eyes were bugged open with surprise and fear.
+bug_vb02-12529341;bug;They bugged as the red lighted up in the sky.
+bug_vb01-12528553;bug;I got so bugged by them all that I couldn't sit still for more'n one minute.
+bug_vb03-12530317;bug;He's done the right thing. I'd bug, too, if I could.
+bug_vb03-1212189590;bug;You should talk to the boys in the office who worked on the case, if you haven't bugged out.
+bug_vb01-1212630490;bug;A former Los Angeles Sheriff's Department narcotics detective said the FBI has ‘planted’ and bugged virtually every hotel room in Los Angeles for more than a year.
+bug_vb03-1212189640;bug;‘We'll be bugging off now.’ ‘Where?’ ‘Nae bother. It's a good thing to get out o' here.’
+bum_vb02-12226504;bum;‘It bams!’ said Rob, and he was silent.
+bum_vb02-1213117930;bum;To Bum to play the bag-pipe or fiddle.
+bum_vb06-12232022;bum;I must go and bum and talk with some other poor wretches.
+bum_vb06-12232091;bum;He was bumming the porter.
+bum_vb06-1214937750;bum;He's bummin' it again.
+bum_vb06-1215156420;bum;‘I guess I'll bum on you!’ said the stranger to the old fisherman, ‘and save some time.’
+bum_vb02-1213186310;bum;‘You will not have that,’ said the young man sternly, ‘you are bumping yourself up too much.’
+bum_vb02-1213186270;bum;Begbie was bummin' away.
+bumper_nn01-1211728650;bumper;To say to the fellow that we met there and was trying to give him a bump with my shoulder.
+bumper_nn01-12094157;bumper;The Bumper that I ne'er took at first I'll take with you in good old fashion, For a Health to you and your family!
+bumper_nn01-12094214;bumper;At the General's they had a bouncer dinner with fine wine and port.
+bumper_nn02-12095693;bumper;The Bumpers will presently be here in force, to take up their station by the side of the stream.
+bumper_nn01-12094368;bumper;The ‘Bumbers’ were the first stop.
+bumper_nn01-12094405;bumper;The first class of bumpers consists of large elastic cushions.
+bumper_nn01-12094500;bumper;The Bumper is an improvement on our old-fashioned wooden mallets for beating stamps into sheets.
+bumper_nn03-12097912;bumper;‘I've a 'ard one for yer,’ he said, producing a bumper from his pocket, ‘and it's no half-bad, neither.’
+adapt_vb01-16982024;adapt;The world has been adapted to the wants of man.
+adapt_vb01-16982122;adapt;I adapted the name from that, which was given the village near Sallin.
+adapt_vb01-217220174;adapt;It is necessary that we should adapt ourselves.
+adapt_vb01-16982098;adapt;The very same machinery may, by adapting it for the work of another system, be employed to produce something entirely different in form from what was formerly obtained by its agency.
+adapt_vb01-216952082;adapt;The adaptation of Shakespeare's works into French has been attempted with little success.
+adapt_vb01-220241599;adapt;Animals will not readily assume any new character in order to conform themselves to the conditions of their environment, but will, by a process of selection, adapt themselves either from within or without to such conditions.
+adapt_vb01-16982160;adapt;They were not sufficiently well adapted to the conditions on board ship for them to be used freely to the exclusion of ordinary stowage.
+adapt_vb01-220155658;adapt;The eye is a very sensitive organ and it requires a little time for it to adapt itself to the darkness and for the pupil to open.
+adapt_vb01-216952088;adapt;As you get more intimate, you'll need to be able to adapt your style of communication.
+altar_nn01-6243782;altar;The alter was adorned by paintings and statues of the deities.
+altar_nn01-6243946;altar;I was then in the midst of those scenes which the Romish religion allows to accompany the celebration of the altar.
+altar_nn01-246557463;altar;Here's alters made of painted wood and glass.
+altar_nn01-6244026;altar;In the altar there is a fair copious crucifix, and it is garnished with flowers, and the priest wears on the night before he goes to his sleep, his surplice and stole.
+altar_nn01-6244199;altar;The old English Altars were usually inscribed in the character of a prayer to their patron saint.
+altar_nn01-279027951;altar;The altar is of wood, richly painted, and surrounded with iron grills, that the people may not approach too near to it.
+altar_nn01-6243881;altar;To the people the church was not so much a house of prayer as a social altar.
+altar_nn01-6244246;altar;The alters are about six inches high and two feet apart, and the blocks to be floated on them should not be narrower than three feet from side to side and two feet from front to back, otherwise they would have little lateral stability when floating on the altars.
+altar_nn01-246571657;altar;I'd like to see you led to the altar by that cute little blond.
+bear_vb01-1291131470;bear;In a moment she bore, to her bosom, the secret.
+bear_vb01-1284170800;bear;My infant still beareth the child in the womb of my breast.
+bear_vb01-1288658670;bear;Their countenance bore no expression of alarm.
+bear_vb01-25251331;bear;She can't bear the doctor.
+bear_vb01-25251903;bear;The following officers are bore on the establishment for this island.
+bear_vb01-25252428;bear;Their laws of peace and war, and the rules that bear On questions disputed, or that decide right and wrong.
+bear_vb01-1292288380;bear;‘There is something for you,’ said Sir Roger, ‘for I'm bearing away.’
+bear_vb02-1273585540;bear;In the winter of 1851–2 the market was very heavily bored by heavy receipts from England and Ireland.
+bear_vb01-1292007580;bear;His spirit has never borne the strain of the world's malice and enmity without becoming stooping or hardening in character.
+believe_vb01-23841380;believe;I have no occasion to believe in the wisdom of kings.
+believe_vb01-23841964;believe;If we believe what we wish in thought.
+believe_vb01-23841566;believe;The doctrine, that we may be justified without believing in the Trinity is a modern notion.
+believe_vb01-197318942;believe;It is the same with the eyes. A man should not be asked, if he has seen a thing. If it really was seen, he must believe his sight.
+believe_vb01-23841493;believe;I believe you could not conceive me capable of such a trick.
+believe_vb01-197319184;believe;I believe in the miracle, but I do not believe the miracles are now going on at a rate of two a minute.
+believe_vb01-197319205;believe;The people believe in their sovereign, and he will not fail to deserve their confidence.
+believe_vb01-23842140;believe;It was believed that some of the objects might still survive the long course of the year.
+chair_nn01-9765748;chair;On the chairs we'll set them down.
+chair_nn01-9765918;chair;A little stool or a bed-chair are placed against some low wall.
+chair_nn01-9766670;chair;To which The Dean with strong emphasis of voice replies—‘If we don't we all will lose our lives.’—The Deacon rising up ‘Now Chair,’ says he, ‘I must make use of my right.’
+chair_nn01-9766607;chair;He has been invited to occupy for the present, the chair of Mr. Wm. Pitt.
+chair_nn01-9766309;chair;On each side of each chair were placed two large vases, one for victuals and one for drink.
+chair_nn01-9766034;chair;The chair, as it is called from its resemblance to that piece of furniture, has a long, low-backed seat, supported by iron legs, and on each side projecting from the back is fixed a hollow tube, about nine feet long.
+chair_nn01-9766861;chair;We went on to the station, in my chair, and found some other ladies waiting there.
+chair_nn01-128025765;chair;The 7th January was when the new 12-passenger chair was completed.
+commissary_nn01-8741595;commissary;The commissary, instead of summoning the parties, was ordered to make a visit to the parochial churchwardens and sidesmen for that purpose.
+commissary_nn01-8741458;commissary;They sent their commissaries to the head of every town, to direct the operations of their respective parties.
+commissary_nn01-8741694;commissary;This order is executed by the Commissary, on a day when he is usually at the Chancellor's table.
+commissary_nn01-8741914;commissary;These Commissaries of Police were the only officials of that name, and the Commissaries of the Army was a designation unknown to Paris.
+commissary_nn01-8741696;commissary;There was a Commissary elected annually to attend to such causes as came before him in the Courts of the College.
+commissary_nn01-1169182030;commissary;The following is the price of things from each store: Bread and Flour 18c., Butter 1c., Tea 1½c, Coffee 1c, Eggs 15c., Milk 8c. per quart. These prices will be found in the different Commissaries throughout the army.
+commissary_nn01-8741748;commissary;His duties are those of commissary to the regiment.
+commissary_nn01-8741897;commissary;In each county there is a trial Court, or Commissary Court as it has been called since 1845, presided over by a commissioner.
+commissary_nn01-8741545;commissary;The chief commandant of the city, the ‘People's Commissary’ of Police and the ‘General Attorney’ of the city.
+demonstrate_vb01-7101921;demonstrate;To demonstrate, that any man will be completely secure from fear in the same proportion.
+demonstrate_vb01-7101810;demonstrate;Her love I felt, and in my joy I sought To demonstrate it to him in act.
+demonstrate_vb01-315178930;demonstrate;All are ready to demonstrate their power to you by some bloody and fatal scene.
+demonstrate_vb01-7102011;demonstrate;This experiment plainly demonstrates the point in which the different organs are to be distinguished.
+demonstrate_vb01-314845937;demonstrate;It was now the fashion to demonstrate oneself as much against French as the Italians had formerly done against Italian fashions.
+demonstrate_vb01-271303268;demonstrate;When they are permitted to demonstrate by carrying on Sunday schools, Sunday parades and Sunday processions.
+demonstrate_vb01-271303261;demonstrate;He has not been taught to demonstrate or to show the pupils how things are done.
+demonstrate_vb01-7102148;demonstrate;They will demonstrate ‘Aimable’, an oil that is absolutely non-greasy for everything from bicycle chains to tooth work.
+demonstrate_vb01-271303255;demonstrate;The teacher is teaching her pupils to demonstrate. The teacher is demonstrating and her pupils are practising.
+example_nn01-5179697;example;The ancestor to each new generation Alike from morn to eve, I've been.
+example_nn01-5179801;example;The British forces should have been taught by the example and success of their allies to respect those things, the loss of which would be fatal to their cause.
+example_nn01-5179228;example;In this example of a different species of animal, we have a still more striking illustration of the influence of habit and training in the formation of a fixed type or manner.
+example_nn01-1209893860;example;This prince has been long esteemed by our people the aule of virtue and wisdom.
+example_nn01-5179443;example;The example is when we infer the general truth from some particular instances.
+example_nn01-1210008660;example;He was himself the very example of what was most to be deplored and ridiculed in that state of society.
+example_nn01-5179487;example;That man should be made a example was the idea.
+example_nn01-5179594;example;The only example that I can find is the case of John Wesley.
+example_nn01-1213339270;example;The great example of the early history of England.
+explosion_nn01-4812714;explosion;He who could thus endure the Explosions and Defluxions that followed his triumphant Progress, would deserve to be made immortal in the Temple of Fame.
+explosion_nn01-4812851;explosion;The violent explosions of nitro-ammonium are often accompanied with the formation of nitric oxide.
+explosion_nn01-4812933;explosion;The thunder-claps seemed to beat upon my ear with loud and explosions of sound, which made the very air around me shake and vibrate.
+explosion_nn01-4813022;explosion;It was with no meaner pleasure, that we awaited the moment when the explosions should cease to be heard in the vicinity.
+explosion_nn01-1197139000;explosion;An explosure, like a new creation, was immediately announced.
+explosion_nn01-1210123050;explosion;The explosions in these cases seem to have been due mainly to an over-pressure of steam in the tubes.
+explosion_nn01-4812988;explosion;In my opinion, it pays to practise explosions from as many positions as possible.
+explosion_nn01-4813077;explosion;One might expect, after this explosion in number, that more and better books about Shakespeare would be available to scholars.
+explosion_nn01-1196969050;explosion;More than 50 20-pound rockets were fired during the night and explodes damaged three buildings.

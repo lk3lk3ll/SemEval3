@@ -3,27 +3,61 @@ import io
 import json
 import os
 import time
+from itertools import islice
 from typing import Iterator, Tuple
-from itertools import batched
+# from itertools import batched
 import torch
 from transformers import BertTokenizer, BertModel
 import Levenshtein
 import functools
 
+UNDERLYING_BERT_MODEL = "bert-base-uncased"
+
+def get_bert_tokenizer():
+    return BertTokenizer.from_pretrained(UNDERLYING_BERT_MODEL)
+
+def get_bert_model():
+    return BertModel.from_pretrained(UNDERLYING_BERT_MODEL)
+
+# workaroud for python 3.11
+def batched(iterable, n):
+    if n < 1:
+        raise ValueError('n must be at least one')
+    iterator = iter(iterable)
+    while batch := tuple(islice(iterator, n)):
+        yield batch
+
 class LemmaInfo:
     def __init__(self, lemma: str):
         self.lemma = lemma
         self.senses = []
+        self.sense_indices = []
         self.variants = []
 
+class SenseInfo:
+    def __init__(self, sense_id: str, lemma: str, example: str):
+        self.sense_id = sense_id
+        self.lemma = lemma
+        self.example = example
 
 class LemmaMetaData:
     lemmas: dict[str, LemmaInfo]
+    senses: dict[str, SenseInfo]
+    senses_list: list[str]
 
     def __init__(self):
         self.lemmas = {}
+        self.senses = {}
+        self.senses_list = []
 
-    def add_sense(self, lemma: str, sense_id: str):
+    def num_senses(self) -> int:
+        return len(self.senses)
+
+    def get_sense_by_index(self, idx: int) -> SenseInfo:
+        sense_id = self.senses_list[idx]
+        return self.senses[sense_id]
+
+    def add_sense(self, lemma: str, sense_id: str, example: str):
         if sense_id is None or sense_id == "":
             raise RuntimeError(f"sense <{sense_id}> is empty")
         if ";" in sense_id or "\t" in sense_id:
@@ -32,6 +66,13 @@ class LemmaMetaData:
             self.lemmas[lemma] = LemmaInfo(lemma)
         if sense_id not in self.lemmas[lemma].senses:
             self.lemmas[lemma].senses.append(sense_id)
+            if sense_id in self.senses:
+                raise RuntimeError(f"sense_id <{sense_id}> is duplicated")
+            example = example.replace(";", ",")
+            self.senses[sense_id] = SenseInfo(sense_id, lemma, example)
+            sense_index = len(self.senses_list)
+            self.lemmas[lemma].sense_indices.append(sense_index)
+            self.senses_list.append(sense_id)
 
     def add_variant(self, lemma: str, variant: str):
         if variant is None or variant == "":
@@ -44,21 +85,41 @@ class LemmaMetaData:
             self.lemmas[lemma].variants.append(variant)
 
     def get_variants(self, lemma: str) -> list[str]:
+        if lemma not in self.lemmas:
+            raise RuntimeError(f"unknown lemma: {lemma}")
         return self.lemmas[lemma].variants
 
+    def get_sense_indices(self, lemma: str) -> list[str]:
+        if lemma not in self.lemmas:
+            raise RuntimeError(f"unknown lemma: {lemma}")
+        return self.lemmas[lemma].sense_indices
+
     def write(self):
-        with open(os.path.join('prepared_data', 'lemmas.txt'), 'w', encoding="utf-8") as f:
+        with open(os.path.join('lemmas.txt'), 'w', encoding="utf-8") as f:
             for _, info in self.lemmas.items():
                 f.write(info.lemma + ';' + "\t".join(info.senses) + ';' + "\t".join(info.variants) + '\n')
+        with open(os.path.join('senses.txt'), 'w', encoding="utf-8") as f:
+            for sense_id in self.senses_list:
+                info = self.senses[sense_id]
+                f.write(info.sense_id + ';' + info.lemma + ';' + info.example + '\n')
 
     def read(self):
         self.lemmas = {}
-        with open(os.path.join('prepared_data', 'lemmas.txt'), 'r', encoding="utf-8") as f:
+        self.senses = {}
+        self.senses_list = []
+        with open(os.path.join('senses.txt'), 'r', encoding="utf-8") as f:
+            for line in f:
+                sense_id, lemma, example = line.strip("\n").split(";")
+                self.senses_list.append(sense_id)
+                self.senses[sense_id] = SenseInfo(sense_id, lemma, example)
+        with open(os.path.join('lemmas.txt'), 'r', encoding="utf-8") as f:
             for line in f:
                 lemma, senses, variants = line.strip("\n").split(";")
-                self.lemmas[lemma] = LemmaInfo(lemma)
-                self.lemmas[lemma].senses = senses.split("\t")
-                self.lemmas[lemma].variants = variants.split("\t")
+                info = LemmaInfo(lemma)
+                info.senses = senses.split("\t")
+                info.variants = variants.split("\t")
+                info.sense_indices = [self.senses_list.index(s) for s in info.senses]
+                self.lemmas[lemma] = info
 
 # {"lemma": "ablute", "sense_id": "ablute_vb01-8301542", "start": 80, "end": 86, "pos": "VB", "year": 1810, "text": "How oft the tear steals down my cheek, And thro' the pool of grief does weep to ablute My soul with pure delight."}
 class OriginalSentence:
@@ -105,7 +166,7 @@ def write_meta_data(data: list[OriginalSentence]):
     meta = LemmaMetaData()
     for sentence in data:
         try:
-            meta.add_sense(sentence.lemma, sentence.sense_id)
+            meta.add_sense(sentence.lemma, sentence.sense_id, sentence.text)
             meta.add_variant(sentence.lemma, sentence.get_lemma_variant())
         except RuntimeError as e:
             raise RuntimeError(sentence.text + ": " + str(e))
@@ -120,35 +181,39 @@ def get_word_from_tokens(tokens: list[str], start: int, end: int) -> str:
         ret += token
     return ret
 
-def generate_tokenized_data(data: list[OriginalSentence], bert_model_name: str) -> Iterator[TokenizedData]:
-    tokenizer = BertTokenizer.from_pretrained(bert_model_name)
+# take sentense and lemma_variant and returns:
+# - token ids
+# - first token of lemma
+# - last token of lemma
+def get_tokenized_data(tokenizer, sentence: str, lemma_variant: str) -> tuple[list[int], int, int]:
+    tokenized_txt = tokenizer.tokenize("[CLS] " + sentence + " [SEP]")
+    if len(tokenized_txt) > 512:
+        tokenized_txt = tokenized_txt[:512]
+    # get the ids of the tokens
+    token_ids = tokenizer.convert_tokens_to_ids(tokenized_txt)
+    word_begin = None
+    word_end = None
+    min_distance = 10000
+    # find lemma variant in tokenized sentence
+    for i in range(len(tokenized_txt) - 1):
+        for j in range(i + 1, len(tokenized_txt)):
+            word = get_word_from_tokens(tokenized_txt, i, j)
+            dist = Levenshtein.distance(lemma_variant.lower(), word.lower())
+            if dist < min_distance:
+                word_begin = i
+                word_end = j
+                min_distance = dist
+    if word_begin is None or word_end is None:
+        raise RuntimeError(f"lemma: {lemma_variant}, sentence: {sentence}, dist: {min_distance}")
+    return token_ids, word_begin, word_end
+
+def generate_tokenized_data(data: list[OriginalSentence]) -> Iterator[TokenizedData]:
+    tokenizer = get_bert_tokenizer()
     # load lemmas
     lemmas = LemmaMetaData()
     lemmas.read()
     for sentence in data:
-        # tokenization
-        tokenized_txt = tokenizer.tokenize("[CLS] " + sentence.text + " [SEP]")
-        if len(tokenized_txt) > 512:
-            tokenized_txt = tokenized_txt[:512]
-        # get the ids of the tokens
-        token_ids = tokenizer.convert_tokens_to_ids(tokenized_txt)
-        word_begin = None
-        word_end = None
-        min_distance = 10000
-        # find lemma variant in tokenized sentence
-        lemma_variant = sentence.get_lemma_variant()
-        for i in range(len(tokenized_txt)):
-            if word_begin is not None and word_end is not None:
-                break
-            for j in range(i + 1, len(tokenized_txt)):
-                word = get_word_from_tokens(tokenized_txt, i, j)
-                dist = Levenshtein.distance(lemma_variant, word)
-                if dist < min_distance:
-                    word_begin = i
-                    word_end = j
-                    min_distance = dist
-        if word_begin is None or word_end is None:
-            raise RuntimeError(sentence.lemma + " " + sentence.get_lemma_variant() + " s: " + sentence.text + " t: " + str(tokenized_txt))
+        token_ids, word_begin, word_end = get_tokenized_data(tokenizer, sentence.text, sentence.get_lemma_variant())
         result = TokenizedData()
         result.lemma = sentence.lemma
         result.sense_id = sentence.sense_id
@@ -158,16 +223,27 @@ def generate_tokenized_data(data: list[OriginalSentence], bert_model_name: str) 
         result.lemma_end = word_end
         yield result
 
-def write_training_data(sentence_list: list[OriginalSentence], device: torch.device, bert_model_name: str, batch_size: int = 100):
+def get_lemma_embedding(model, token_ids: list[int], word_begin: int, word_end: int) -> torch.tensor:
+    token_tensor = torch.tensor([token_ids])
+    segment_tensor = torch.full_like(token_tensor, 1)
+    # process sentense
+    with torch.no_grad():
+        outputs = model(input_ids=token_tensor, token_type_ids=segment_tensor)
+    hidden_states = outputs.last_hidden_state[0]
+    lemma_tokens = hidden_states[word_begin:word_end]
+    lemma_emb = torch.mean(lemma_tokens, dim=0)
+    return lemma_emb
+
+def write_training_data(sentence_list: list[OriginalSentence], device: torch.device, batch_size: int = 100):
     # Load pre-trained model with the weights
-    model = BertModel.from_pretrained(bert_model_name).to(device)
+    model = get_bert_model().to(device)
     # Put the model in "evaluation" mode, meaning feed-forward operation.
     model.eval()
     start_sec = time.time()
-    padding_id = BertTokenizer.from_pretrained(bert_model_name).convert_tokens_to_ids(["[PAD]"])
-    with open(os.path.join("prepared_data", "data.csv"), "w") as f:
+    padding_id = get_bert_tokenizer().convert_tokens_to_ids(["[PAD]"])
+    with open(os.path.join("prepared_data.csv"), "w") as f:
         f.truncate()
-        for batch_index, batch in enumerate(batched(generate_tokenized_data(sentence_list, bert_model_name), batch_size)):
+        for batch_index, batch in enumerate(batched(generate_tokenized_data(sentence_list), batch_size)):
             max_len = functools.reduce(max, [len(data.token_ids) for data in batch])
             token_data = [data.token_ids + padding_id * (max_len - len(data.token_ids)) for data in batch]
             token_tensor = torch.tensor(token_data).to(device)
@@ -195,14 +271,18 @@ def write_training_data(sentence_list: list[OriginalSentence], device: torch.dev
                 elapsed_sec = time.time() - start_sec
                 print(f"{(batch_index + 1) * batch_size} of {len(sentence_list)} done, elapsed time: {elapsed_sec} sec.")
 
-# write metadata and training data
+def main():
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    print(f"Device: {device}")
 
-print(f"Device: {device}")
+    data = read_all_data()
+    min_year = functools.reduce(min, [s.year for s in data])
+    max_year = functools.reduce(max, [s.year for s in data])
+    print(f"Loaded {len(data)} sentences: from {min_year} to {max_year}")
 
-data = read_all_data()
-print(f"Loaded {len(data)} sentences")
+    write_meta_data(data)
+    write_training_data(data, device)
 
-write_meta_data(data)
-write_training_data(data, device, 'bert-base-uncased')
+if __name__ == "__main__":
+    main()
